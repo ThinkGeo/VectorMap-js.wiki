@@ -2,7 +2,7 @@ A point of interest, or POI, is a specific point location that someone may find 
 
 Compared with traditional map providers, where native image files, like bitmap, PNG, JPEG etc. are drawn on the map for representing the POIs; Map Suite VectorMap.js supports using "Font-set" as POI icons. "Map Suite Icon Font-set" was created by ThinkGeo as an icon set made for map designers. It includes hundreds of icons for common points of interest, such as stores, parks, schools, and so on. Each icon is available in SVG format and other font format such as \*.ttf, \*.woff, \*.eot and \*.woff2.
 
-Let's take a look at an example using "Map Suite Icon Font-set" and see how it can enhance your map creation.
+Let's take a look at an example using "Vector Map Icons" or check the project at [https://github.com/ThinkGeo/VectorMap-icons](https://github.com/ThinkGeo/VectorMap-icons) to see how it can enhance your mapping solution.
 
 ## Install
 
@@ -32,7 +32,7 @@ npm i vectormap-icons
 
 After installed successfully, you can find the related files under your project as shown below:
 
-![](/assets/ThinkgeoFont.JPG)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/ThinkgeoFont.JPG)
 
 #### Use it in HTML page
 
@@ -98,7 +98,7 @@ Let's take "`hospital`" and "`golf`" for example, its Vector StyleJson should be
 
 After all these changes, refresh the map in browser, the map should look like as following:
 
-![](/assets/gol in map.png)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/gol%20in%20map.png)
 
-Please move to[ icon page](http://maptest.thinkgeo.com/maps/icon-editor/index.html) to see more details about the ThinkGeoFont.
+
 
