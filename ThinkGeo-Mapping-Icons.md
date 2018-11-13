@@ -1,6 +1,3 @@
-#
-ThinkGeo Mapping Icons
-
 A point of interest, or POI, is a specific point location that someone may find useful or interesting. An example is a point on the Earth representing the location of the Space Needle, or a point on Mars representing the location of the martian mountain, Olympus Mons.
 
 Compared with traditional map providers, where native image files, like bitmap, PNG, JPEG etc. are drawn on the map for representing the POIs; Map Suite VectorMap.js supports using "Font-set" as POI icons. "Map Suite Icon Font-set" was created by ThinkGeo as an icon set made for map designers. It includes hundreds of icons for common points of interest, such as stores, parks, schools, and so on. Each icon is available in SVG format and other font format such as \*.ttf, \*.woff, \*.eot and \*.woff2.
