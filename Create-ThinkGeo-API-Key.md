@@ -2,13 +2,14 @@ To access ThinkGeo's Cloud services, you'll need a ThinkGeo account.
 
 ### 1. Go to [https://cloud.thinkgeo.com](https://cloud.thinkgeo.com)
 
-![](/assets/GIS_Server_Login_Button.jpg)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/GIS_Server_Login_Button.jpg)
 
 ### 2. Login with Your ThinkGeo Account
 
 After clicking the `Login with ThinkGeo Account` button, you will be taken to the login page shown below.
 
-![](/assets/register.png)If you already have a ThinkGeo account, simply enter your username and password and click `Login`. You can then proceed to step 4, "Get an API Key".
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/register.png)
+If you already have a ThinkGeo account, simply enter your username and password and click `Login`. You can then proceed to step 4, "Get an API Key".
 
 If you don't have a ThinkGeo account yet, proceed to the next step.
 
@@ -16,11 +17,11 @@ If you don't have a ThinkGeo account yet, proceed to the next step.
 
 If you do not have a username and password, simply click `Register for Free` to create a new ThinkGeo account.
 
-![](/assets/regiter.png)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/regiter.png)
 
 Provide the requested information and complete the signup process.
 
-![](/assets/sign up .png)After registering, you'll receive an email containing a link that you must click to activate your ThinkGeo account. Once you've done that, return to [https://cloud.thinkgeo.com](https://cloud.thinkgeo.com) and follow steps 1 and 2 above.
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/sign%20up%20.png)After registering, you'll receive an email containing a link that you must click to activate your ThinkGeo account. Once you've done that, return to [https://cloud.thinkgeo.com](https://cloud.thinkgeo.com) and follow steps 1 and 2 above.
 
 ### 3. Get an API Key
 
@@ -28,11 +29,11 @@ In Cloud Server, the API services do not allow access without authentication. If
 
 * After you've logged in to the Admin Area, you should see some menus on the left-hand side. Clicking `Clients` will take you to the client management page and you will see:
 
-![](/assets/clients.png)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/clients.png)
 
 * Click the `Add Client` button under the clients table list. Now you should see a module like the one below:
 
-![](/assets/create client.png)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/create%20client.png)
 
 **Name**: The name of the new client. \(Required\)
 
@@ -52,5 +53,5 @@ In Cloud Server, the API services do not allow access without authentication. If
 
 Now, you've created a new client ready for use in GIS Server.
 
-![](/assets/add api key.png)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/add%20api%20key.png)
 
