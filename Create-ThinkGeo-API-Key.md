@@ -1,6 +1,3 @@
-#
-Create ThinkGeo API Key
-
 To access ThinkGeo's Cloud services, you'll need a ThinkGeo account.
 
 ### 1. Go to [https://cloud.thinkgeo.com](https://cloud.thinkgeo.com)
