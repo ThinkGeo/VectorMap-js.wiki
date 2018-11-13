@@ -154,5 +154,5 @@ zoom: 4,
 
 __Step 6__. Run "index.html" page and a beautiful map is there.
 
-![](https://legacy.gitbook.com/5224d17a-300d-4eaa-8d69-0566745650c3)
+![](https://thinkgeo.gitbooks.io/map-suite-vector-map-js/content/assets/GettingStartedMap.jpg)
 
