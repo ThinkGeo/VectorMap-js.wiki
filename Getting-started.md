@@ -1,6 +1,3 @@
-#
-## Getting started
-
 > The Map Suite VectorMap.js illustrated "GettingStarted" Guide will guide you through the process of creating a sample application and will help you become familiar with Map Suite SDKs. It will show you how to create a beautiful map embedded in a HTML page using VectorMap.js.
 
 ### Download the sample
