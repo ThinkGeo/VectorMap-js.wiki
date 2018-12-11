@@ -2,7 +2,7 @@
 
 ### Download the sample
 
-![](/assets/Download.png) [Download Sample Code from GitHub ](https://github.com/ThinkGeo/VectorMap-js/blob/develop/examples/Hello%20World.html)
+![](/assets/Download.png) [Download Sample Code from GitHub ](https://github.com/ThinkGeo/VectorMap-js/blob/develop/example/Hello%20World.html)
 
 
 ### **HTML Text Editor**
